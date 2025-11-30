@@ -1,0 +1,107 @@
+body{
+    background-color: cornsilk;
+}
+h1{
+    font-style: italic;
+}
+h2{
+    font-weight:lighter;
+}
+h3{
+    font-size: 80px;
+}
+#ONE,#TWO,#THREE{
+    font-size: 40px;
+    line-height: 30PX; /*SPACE BETWEEN LINES (line height)*/
+}
+
+#FOUR,#FIVE{
+    font-size: 40px;
+    color: darkgreen;
+    font-family:'Times New Roman', Times, serif;
+}
+
+/*we can also use online font by font.google.com we need to select any font its shows online link we need to past that link below the CSS link tag under the head tag in html file, then we need to copy that font type in css file that show below the link on same page.
+And one more method to get online font is to copy CSS import url then past it to your CSS file then copy past that font type to your CSS file but this method takes loading time at the time of website use so we normally use that html file links method*/
+#SIX{
+  font-family: "Playwrite MX Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+}
+
+#SEVEN{
+  font-family: "Sixtyfour", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  font-variation-settings:
+    "BLED" 0,
+    "SCAN" 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+MX+Guides&family=Rubik+80s+Fade&family=Sixtyfour&display=swap');
+
+.EIGHT{
+  font-family: "Rubik 80s Fade", system-ui;
+  font-weight: 400;
+  font-size: 40px;
+  color: darkorange;
+}
+
+
+#NINE{
+  font-family: "Rubik 80s Fade", system-ui;
+  font-weight: 600;
+  font-size: 40px;
+  color: crimson;
+}
+
+
+/*COLOR TAG*/
+/*there are basically three 4 type of methods to apply color
+1. applying color by named it normally we do*/
+#ONE{
+  background-color: chartreuse;
+  color: blueviolet;
+}
+
+/*2. applying color by rgb & rgba value "a" stands for alpha value it used for color transparency from 0.001 to 1.0.*/
+#TWO{
+  background-color:rgb(229, 52, 70);
+ color: rgb(23, 162, 237);
+}
+#THREE{
+  background-color:rgba(221, 255, 1, 0.54);
+ color: rgba(0, 0, 0, 0.579);
+}
+
+
+/*3. applying color by Hexadecimal ex:#rrggbbaa* 
+1st 2 digit "rr" represent the red value of rgb 
+2nd 2 digit "gg" represent the green value of rgb 
+3rd 2 digit "bb" represent the blue value of rgb 
+4th 2 digit "aa" represent the alpha value for rgb transparency from 0.001 to 1.0*/
+#FOUR{
+  background-color:#ffb7003f;
+}
+
+/*4. applying color by hsla 
+
+{h}: represent the hue it is a degree on the color wheel from 0 to 360. 0 & 360 is red, 120 is green, 240 is blue and we can select any color from that wheel.
+
+{s}: represent the saturation its like intensity of a color.it is in percentage value from 0% to 100%,  
+100% is full color no shades of gray,
+50% is 50% gray, but we can still see the color
+0% is completely gray,we can no longer see color
+
+{l}: represent the lightness of a color, base on the requirement how much light we want to give the color in 0% to 100%.
+
+{a} represent the alpha value as we already know its use for color transparency from 0.001 to 1.0*/
+
+#FIVE{
+  background-color: hsla(115, 50%, 70%, 0.851);
+  background-color: hsl(hue, saturation, lightness);
+  color: hsla(0, 99%, 33%, 1.0);
+}

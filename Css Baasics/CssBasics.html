@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--Internal styling method which works same as inline with some minor changes but whenever inline & internal properties collapse on same context then the priority goes to inline style method because inline in much closer to context as compare to internal styling method.
+    if we want to change the priority from inline to internal or internal to inline, we just we need to mention !important at ending so change properties according to importance we mention-->
+    <style>
+
+    /* In this internal styling method we use selector, property & property value
+    like example:   ~"h1" is in a place of selector where we want to apply styling
+                    ~ "color" is a property type
+                    ~ "darkorchid" is a property value*/
+h1        {
+            color: darkorchid;
+        }
+h2{
+    color: darkorange;
+}
+p{
+    background-color:limegreen !important;
+}        
+    </style>
+</head>
+<body>
+    <h1>CSS baics</h1>
+
+    <!--Inline CSS Method is used in particular code line tag which look quit easy but in complex styling process this method looks terrifying hard to identify so we normally avoid this inline styling method. there 2 more styling methods are there internal & external-->
+    <p style="background-color: chartreuse;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi quo alias nobis laboriosam vero illum dolorum est dolor pariatur fugit, veniam fugiat aut facilis eligendi error, sunt accusantium. Atque, eius.</p>
+
+    <P style="color: bisque;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil, recusandae ratione, beatae quod facilis repudiandae amet voluptatum accusantium accusamus impedit velit ipsum? Modi optio beatae veritatis quaerat nemo unde recusandae ea explicabo in molestias a consequatur molestiae et dolor ducimus voluptate cupiditate odio, maxime aspernatur eaque placeat illo voluptatibus. Corporis.</P>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum ratione fuga error perspiciatis dolorem. Ipsa nemo doloribus consectetur rerum rem nam minus eum ipsam temporibus iusto est tempore provident animi atque et nostrum suscipit ullam, perferendis qui. Magni incidunt quasi, praesentium laudantium autem facere nihil, doloremque est dolores sapiente modi ea omnis nemo sunt voluptate fugit dolore eius, expedita maxime?</p>
+
+    <!--External styling method is easy to use we just need to create CSS file with .css extension then we need to link this css file to html file to perform styling.
+    when ever internal or external styling collapse who is near to content internal styling or external styling link who ever is near gets priorities to apply there styling properties to that content and we can also mark as !important in styling tags to get priority-->
+    <link rel="stylesheet" href="CssBasic.css">
+
+    <h2>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi quo alias nobis laboriosam vero illum dolorum est dolor pariatur fugit, veniam fugiat aut facilis eligendi error, sunt accusantium. Atque, eius.</p>
+
+    <P style="background-color: bisque;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil, recusandae ratione, beatae quod facilis repudiandae amet voluptatum accusantium accusamus impedit velit ipsum? Modi optio beatae veritatis quaerat nemo unde recusandae ea explicabo in molestias a consequatur molestiae et dolor ducimus voluptate cupiditate odio, maxime aspernatur eaque placeat illo voluptatibus. Corporis.</P>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum ratione fuga error perspiciatis dolorem. Ipsa nemo doloribus consectetur rerum rem nam minus eum ipsam temporibus iusto est tempore provident animi atque et nostrum suscipit ullam, perferendis qui. Magni incidunt quasi, praesentium laudantium autem facere nihil, doloremque est dolores sapiente modi ea omnis nemo sunt voluptate fugit dolore eius, expedita maxime?</p>
+</body>
+</html>

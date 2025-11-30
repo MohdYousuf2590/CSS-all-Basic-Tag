@@ -1,0 +1,11 @@
+        /*ID selector*/
+        #second{
+            background-color: cornflowerblue;
+        }
+        /*class selector*/
+        .third{
+            background-color: coral;
+        }
+        #forth,.fifth{
+            background-color: rgb(9, 212, 206);
+        }
